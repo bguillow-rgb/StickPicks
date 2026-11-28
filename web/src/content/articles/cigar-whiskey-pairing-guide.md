@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "cigar-rum-pairing-guide"
   - "cigar-cognac-brandy-pairing-guide"
+  - "cigar-tequila-mezcal-pairing-guide"
   - "cigar-beer-pairing-guide"
-  - "cigar-coffee-pairing-guide"
 faqs:
   - q: "What whiskey goes best with a full-bodied cigar?"
     a: "High-proof bourbon, cask-strength expressions, or heavily peated Islay Scotch are your best bets. The bold intensity of these spirits can hold its own against a full-bodied Nicaraguan or Maduro without either overpowering the other."

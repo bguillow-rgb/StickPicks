@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "cigar-beer-pairing-guide"
   - "cigar-rum-pairing-guide"
+  - "cigar-tequila-mezcal-pairing-guide"
   - "cigar-whiskey-pairing-guide"
-  - "cigar-wine-pairing-guide"
 faqs:
   - q: "Is cognac or whiskey better with cigars?"
     a: "Both work well, but cognac is often considered more elegant alongside premium cigars. Its softer fruit and vanilla notes are less assertive than a peated Scotch, making it easier to balance with a wide range of cigar strengths. Whiskey tends to dominate lighter cigars; cognac tends to harmonize with them."
