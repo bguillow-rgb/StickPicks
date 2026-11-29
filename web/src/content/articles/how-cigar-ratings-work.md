@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-wrapper-color-guide"
   - "cigar-band-meanings-explained"
   - "cigar-foot-types-open-closed-shaggy"
-  - "cigar-strength-vs-body"
+  - "cigar-reserva-vs-gran-reserva-explained"
 faqs:
   - q: "What does a 90-rated cigar mean?"
     a: "A score of 90 or above indicates an excellent cigar with superior construction, flavor complexity, and a consistent burn. Most collectors and retailers consider 90+ the threshold for a genuinely standout smoke worth buying in quantity."
