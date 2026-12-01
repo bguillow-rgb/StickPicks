@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-draw-tool-guide"
   - "how-to-use-a-cigar-sampler"
   - "best-cigar-for-time-of-day"
-  - "box-pressed-cigars-guide"
+  - "best-everyday-cigar-guide"
 faqs:
   - q: "What is a cigar nubber?"
     a: "A cigar nubber is a small spike or fork-style tool designed to pierce the side of a cigar near its head end, acting as a handle so you can smoke the final inch or two without burning your fingers."
