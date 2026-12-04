@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "connecticut-shade-vs-broadleaf-cigar"
   - "cigar-wrapper-types-guide"
+  - "maduro-vs-natural-cigar"
   - "ecuadorian-wrapper-cigars-guide"
-  - "nicaraguan-vs-dominican-cigars"
 faqs:
   - q: "Is Connecticut or Habano stronger?"
     a: "Habano is stronger. Connecticut Shade is typically mild to medium; Habano runs medium to full. That said, the filler blend matters too, a Connecticut-wrapped cigar with heavy Nicaraguan filler can still punch harder than expected."

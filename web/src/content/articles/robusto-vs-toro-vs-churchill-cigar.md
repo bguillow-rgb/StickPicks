@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-sizes-and-shapes-guide"
   - "how-long-should-a-cigar-last"
   - "cigar-ring-gauge-flavor-guide"
-  - "cigar-punch-vs-cutter"
+  - "maduro-vs-natural-cigar"
 faqs:
   - q: "What is the main difference between a Robusto and a Toro?"
     a: "A Toro is roughly an inch longer and slightly thicker than a Robusto. That extra length adds 20, 30 minutes of smoke time and typically a longer, more developed middle third, the 'sweet spot' most collectors prize."

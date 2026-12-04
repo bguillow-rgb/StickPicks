@@ -13,10 +13,10 @@ quickAnswer: "Nicaraguan cigars are typically fuller-bodied with bold earth, pep
 publishedAt: "2026-09-26"
 author: "Stick Picks"
 relatedSlugs:
+  - "maduro-vs-natural-cigar"
   - "cigar-country-of-origin-flavor-guide"
   - "connecticut-vs-habano-wrapper-cigar"
   - "oscuro-cigar-wrapper-guide"
-  - "cigar-punch-vs-cutter"
 faqs:
   - q: "Are Nicaraguan cigars stronger than Dominican cigars?"
     a: "Generally yes. Nicaraguan tobacco, especially from the Estelí region, is known for its intense, full-bodied profiles with natural spice and pepper. Dominican cigars typically fall in the mild-to-medium range, though fuller Dominican blends exist."

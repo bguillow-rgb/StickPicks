@@ -16,7 +16,7 @@ relatedSlugs:
   - "buying-cigars-by-the-box-vs-singles"
   - "cigar-punch-vs-cutter"
   - "cigar-factory-seconds-and-overruns-guide"
-  - "nicaraguan-vs-dominican-cigars"
+  - "maduro-vs-natural-cigar"
 faqs:
   - q: "What is the difference between a cigar sampler and a 5-pack?"
     a: "A sampler typically includes cigars from different blends, wrappers, or brands, designed for exploration. A 5-pack contains five cigars of a single blend and size, designed for deeper evaluation or consistent rotation."
