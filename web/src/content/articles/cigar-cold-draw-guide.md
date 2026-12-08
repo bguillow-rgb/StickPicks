@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "how-to-fix-cigar-draw-problems"
   - "how-to-inspect-a-cigar-before-lighting"
+  - "how-to-purge-a-cigar"
   - "cigar-storage-temperature"
-  - "cigar-band-meanings-explained"
 faqs:
   - q: "What should a cigar cold draw feel like?"
     a: "It should offer gentle, consistent resistance, similar to sipping through a slightly loose cocktail straw. You want effortless airflow without it feeling completely open or so tight you have to strain."
