@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "connecticut-vs-habano-wrapper-cigar"
   - "maduro-vs-natural-cigar"
+  - "mexican-san-andres-wrapper-cigar-guide"
   - "cigar-wrapper-types-guide"
-  - "cigar-humidity-by-type-wrapper-origin"
 faqs:
   - q: "Is Connecticut Broadleaf the same as a maduro wrapper?"
     a: "Not exactly, but Connecticut Broadleaf is frequently used to make maduro-style cigars. Its thick leaf ferments exceptionally well, developing the dark color and natural sweetness associated with maduro wrappers. However, maduros can be made from other leaf types too, 'maduro' describes the fermentation process, not a specific variety."

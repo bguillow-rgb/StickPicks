@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "cigar-country-of-origin-flavor-guide"
   - "how-to-taste-a-cigar"
+  - "mexican-san-andres-wrapper-cigar-guide"
   - "nicaraguan-vs-dominican-cigars"
-  - "what-is-a-cameroon-wrapper-cigar"
 faqs:
   - q: "Are Honduran cigars strong?"
     a: "Most fall in the medium-to-full range. They have noticeable spice and earth but rarely the raw nicotine punch of the boldest Nicaraguans. Honduran puros like the Camacho Corojo lean full; blended Hondurans like Hoyo de Monterrey Excalibur are decidedly medium."

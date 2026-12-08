@@ -14,9 +14,9 @@ publishedAt: "2026-11-13"
 author: "Stick Picks"
 relatedSlugs:
   - "maduro-vs-natural-cigar"
+  - "mexican-san-andres-wrapper-cigar-guide"
   - "what-is-a-maduro-cigar"
   - "connecticut-vs-habano-wrapper-cigar"
-  - "nicaraguan-vs-dominican-cigars"
 faqs:
   - q: "What does oscuro mean in cigars?"
     a: "Oscuro is Spanish for 'dark.' In the cigar world it refers to the darkest wrapper shade classification, deeper than Maduro, achieved through late harvesting and extended high-temperature fermentation of the tobacco leaf."

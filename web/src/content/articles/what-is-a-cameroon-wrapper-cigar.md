@@ -16,7 +16,7 @@ relatedSlugs:
   - "connecticut-shade-vs-broadleaf-cigar"
   - "connecticut-vs-habano-wrapper-cigar"
   - "honduran-cigars-flavor-guide"
-  - "what-is-a-maduro-cigar"
+  - "mexican-san-andres-wrapper-cigar-guide"
 faqs:
   - q: "Is a Cameroon wrapper mild or strong?"
     a: "Cameroon wrappers are mild to medium in strength. They contribute rich flavor complexity, baking spice, cedar, toasted nuts, without adding significant nicotine intensity, making them approachable for intermediate smokers and experienced collectors alike."
