@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "storing-flavored-cigars-with-regular-cigars"
   - "cigar-filler-binder-wrapper-explained"
+  - "cigar-rule-of-thirds-flavor-guide"
   - "infused-cigars-vs-natural-cigars"
-  - "cedar-sheets-dividers-humidor"
 faqs:
   - q: "Will mixing different cigar brands ruin their flavor?"
     a: "For natural, unflavored cigars, meaningful flavor transfer takes many months to become detectable, and even then the effect is subtle. Most experienced collectors mix brands freely with no noticeable negative impact."

@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-foot-types-open-closed-shaggy"
   - "cigar-humidity-by-type-wrapper-origin"
   - "cigar-parts-anatomy-explained"
-  - "how-to-cut-a-cigar"
+  - "cigar-rule-of-thirds-flavor-guide"
 faqs:
   - q: "What is the most common cigar cap type?"
     a: "The double cap is the most common finish on premium handmade cigars today. It uses a flag plus a circular piece of wrapper leaf glued on top, offering a clean look and reliable structural integrity across a wide range of vitolas."
