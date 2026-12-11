@@ -14,9 +14,9 @@ publishedAt: "2026-11-18"
 author: "Stick Picks"
 relatedSlugs:
   - "cigar-cabinet-humidor-vs-desktop"
+  - "how-to-host-a-cigar-flight-tasting"
   - "how-to-set-up-a-coolidor"
   - "how-to-set-up-a-tupperdor"
-  - "how-to-set-up-a-wineador"
 faqs:
   - q: "How much does it cost to build a walk-in cigar humidor?"
     a: "A closet conversion using green board, a vapor barrier, Spanish cedar shelving, and a mid-range active humidifier typically runs $1,500, $5,000 DIY. Full room builds with floor-to-ceiling cedar paneling, HVAC integration, and custom shelving can exceed $15,000, $30,000 depending on size and finish level."
