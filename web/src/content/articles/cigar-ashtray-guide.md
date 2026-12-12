@@ -13,10 +13,10 @@ quickAnswer: "A great cigar ashtray needs three things: wide, deep rests that cr
 publishedAt: "2026-11-10"
 author: "Stick Picks"
 relatedSlugs:
+  - "how-to-buy-a-humidor"
   - "how-many-cigars-should-i-own"
   - "best-everyday-cigar-guide"
   - "buying-cigars-by-the-box-vs-singles"
-  - "cigar-price-tiers-guide"
 faqs:
   - q: "Can I use a regular cigarette ashtray for cigars?"
     a: "Technically yes, but it's not ideal. Cigarette ashtrays have narrow notches that can pinch or crack a cigar wrapper, and shallow bowls that fill with ash quickly. A cigar-specific ashtray has wider, deeper rests and a larger bowl that's sized for the volume of ash a cigar produces."

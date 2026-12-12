@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "cigar-price-tiers-guide"
   - "how-often-should-you-smoke-a-cigar"
+  - "how-to-buy-a-humidor"
   - "best-cigar-for-time-of-day"
-  - "cigar-aging-humidity-vs-storage-humidity"
 faqs:
   - q: "How much should I spend on an everyday cigar?"
     a: "Most collectors land in the $7, $14 range for their daily driver. Below $7 quality consistency can waver; above $15 starts feeling like an occasion cigar rather than a routine smoke."
