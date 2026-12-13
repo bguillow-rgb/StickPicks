@@ -13,10 +13,10 @@ quickAnswer: "You can smoke cigars indoors at home if you choose the right room,
 publishedAt: "2026-12-03"
 author: "Stick Picks"
 relatedSlugs:
+  - "how-to-smoke-cigars-in-cold-weather"
   - "cigar-aging-humidity-vs-storage-humidity"
   - "cigar-nicotine-sickness-how-to-avoid"
   - "how-far-should-you-smoke-a-cigar"
-  - "how-long-should-a-cigar-last"
 faqs:
   - q: "What is the best room to smoke a cigar in at home?"
     a: "A room with hard floors (tile, hardwood, or concrete), no heavy drapes or upholstered furniture, and a window or exhaust fan you can open outward. A finished garage, basement den, or sunroom with an exterior vent hits all three boxes."

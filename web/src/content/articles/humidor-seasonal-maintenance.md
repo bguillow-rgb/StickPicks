@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-humidor-humidity"
   - "cigar-storage-temperature"
   - "how-to-fix-over-humidified-cigars"
-  - "how-to-store-cigars"
+  - "how-to-smoke-cigars-in-cold-weather"
 faqs:
   - q: "Why does my humidor lose humidity in winter?"
     a: "Indoor heating dries the air dramatically, pulling moisture out of your humidor faster than your humidifier can replace it. Cold air holds less moisture than warm air, so the ambient RH inside your home plummets when the heat is on, and your humidor reacts accordingly."
