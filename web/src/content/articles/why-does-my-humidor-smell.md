@@ -14,9 +14,9 @@ publishedAt: "2026-11-14"
 author: "Stick Picks"
 relatedSlugs:
   - "why-does-my-cigar-taste-bitter"
+  - "why-does-my-cigar-have-no-flavor"
   - "cigar-wrapper-cracking-peeling-fix"
   - "how-to-clean-a-humidor"
-  - "how-to-smoke-cigars-indoors"
 faqs:
   - q: "Is it safe to smoke cigars from a humidor that smells musty?"
     a: "Not until you've fixed the problem. A musty odor indicates excess humidity or early mold growth, both of which can transfer off-flavors to your cigars and potentially make them unsmokeable. Remove the cigars, fix the smell, re-season, and let the box air before returning your sticks."
