@@ -14,9 +14,9 @@ publishedAt: "2026-08-12"
 author: "Stick Picks"
 relatedSlugs:
   - "how-to-read-a-cigar-box"
+  - "cigar-vitola-explained"
   - "how-to-read-cigar-tasting-notes"
   - "cigar-cold-draw-guide"
-  - "cigar-foot-types-open-closed-shaggy"
 faqs:
   - q: "What does the year on a cigar band mean?"
     a: "It typically marks the year the line was founded or first released, not the harvest year of the tobacco inside. A Padrón 1964 band, for example, commemorates the year Padrón was established, not the tobacco's vintage."

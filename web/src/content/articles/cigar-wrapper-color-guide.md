@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-tobacco-seed-varieties-flavor-guide"
   - "cigar-wrapper-types-guide"
   - "cigar-filler-binder-wrapper-explained"
-  - "maduro-vs-natural-cigar"
+  - "cigar-vitola-explained"
 faqs:
   - q: "Does a darker cigar wrapper mean a stronger cigar?"
     a: "Not necessarily. Wrapper color reflects growing and processing conditions, not nicotine content. A dark Maduro wrapper often tastes sweeter and richer, but strength comes from the filler and binder blend. A light Claro cigar can be blended to full strength, and a dark Maduro can be mild."

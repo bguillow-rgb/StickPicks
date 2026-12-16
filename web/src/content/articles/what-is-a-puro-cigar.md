@@ -14,9 +14,9 @@ publishedAt: "2026-11-11"
 author: "Stick Picks"
 relatedSlugs:
   - "cigar-country-of-origin-flavor-guide"
+  - "cigar-vitola-explained"
   - "honduran-cigars-flavor-guide"
   - "how-to-read-a-cigar-box"
-  - "nicaraguan-cigar-regions-esteli-jalapa-condega"
 faqs:
   - q: "Does a puro have to be made in the same country as its tobacco?"
     a: "Not by modern industry convention. Today a cigar can be called a puro if all its tobaccos, wrapper, binder, and filler, come from one country, even if it was rolled in a factory elsewhere. Stricter traditionalists still disagree on this point."
