@@ -14,9 +14,9 @@ publishedAt: "2026-10-22"
 author: "Stick Picks"
 relatedSlugs:
   - "cigar-strength-vs-body"
+  - "cigar-tobacco-seed-varieties-flavor-guide"
   - "cigar-filler-binder-wrapper-explained"
   - "cigar-foot-types-open-closed-shaggy"
-  - "cigar-wrapper-color-guide"
 faqs:
   - q: "What is the difference between ligero, seco, and volado?"
     a: "All three are filler leaf positions on the tobacco plant. Volado (bottom) contributes combustion but almost no flavor. Seco (middle) adds aroma, sweetness, and balance. Ligero (top) brings strength, body, and rich complexity but burns slowly and needs the other leaves around it to burn evenly."

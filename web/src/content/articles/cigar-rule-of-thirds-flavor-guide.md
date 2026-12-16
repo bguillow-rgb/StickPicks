@@ -16,7 +16,7 @@ relatedSlugs:
   - "cigar-aging-timeline-what-happens-year-by-year"
   - "can-you-mix-cigars-in-a-humidor"
   - "cigar-filler-binder-wrapper-explained"
-  - "do-cigars-get-better-with-age"
+  - "cigar-tobacco-seed-varieties-flavor-guide"
 faqs:
   - q: "What is the cigar rule of thirds?"
     a: "The rule of thirds is a tasting framework that divides a cigar into three equal sections, first, second, and final third. Each section smokes differently due to changes in temperature, oil accumulation, and the blend of leaves burning at that moment. Reviewers and collectors use it to describe how a cigar's flavor evolves from start to finish."

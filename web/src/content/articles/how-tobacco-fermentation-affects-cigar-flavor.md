@@ -15,8 +15,8 @@ author: "Stick Picks"
 relatedSlugs:
   - "cigar-country-of-origin-flavor-guide"
   - "cigar-sizes-and-shapes-guide"
+  - "cigar-tobacco-seed-varieties-flavor-guide"
   - "robusto-vs-toro-vs-churchill-cigar"
-  - "what-is-a-pilon-cigar-tobacco"
 faqs:
   - q: "What is tobacco fermentation, exactly?"
     a: "Fermentation is a heat-driven chemical process that occurs after tobacco is cured. Leaves are stacked into large piles (pilónes), where their own weight and moisture generate heat up to 90, 115°F. This breaks down ammonia and other harsh compounds, redistributes oils and sugars, and transforms raw leaf into smooth, smokeable tobacco."
