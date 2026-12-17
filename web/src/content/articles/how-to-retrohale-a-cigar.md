@@ -16,7 +16,7 @@ relatedSlugs:
   - "how-to-smoke-a-cigar"
   - "cigar-aging-humidity-vs-storage-humidity"
   - "cigar-nicotine-sickness-how-to-avoid"
-  - "how-far-should-you-smoke-a-cigar"
+  - "do-you-inhale-cigar-smoke"
 faqs:
   - q: "Is retrohaling the same as inhaling cigar smoke?"
     a: "No, retrohaling is completely different from inhaling. The smoke stays in your mouth and is redirected out through your nasal passages. It never enters your lungs. Inhaling cigar smoke is strongly discouraged because cigars are not made for that."
