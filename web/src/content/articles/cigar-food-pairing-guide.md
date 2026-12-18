@@ -13,10 +13,10 @@ quickAnswer: "The best foods to pair with cigars depend on strength and flavor p
 publishedAt: "2026-11-12"
 author: "Stick Picks"
 relatedSlugs:
+  - "cigar-chocolate-pairing-guide"
   - "cigar-pairing-guide"
   - "how-long-to-rest-cigars-in-humidor"
   - "how-to-cleanse-palate-between-cigars"
-  - "best-cigar-for-time-of-day"
 faqs:
   - q: "Should I eat before smoking a cigar?"
     a: "Yes. Smoking on an empty stomach significantly increases the risk of nicotine-related dizziness or nausea. A solid meal, especially one with proteins and healthy fats, slows nicotine absorption and lets you focus on flavor rather than your stomach."
